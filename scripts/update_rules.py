@@ -27,7 +27,9 @@ def main():
   for url in SOURCES:
    with urllib.request.urlopen(url,timeout=30) as res: raw=res.read(4_000_000).decode('utf-8-sig')
    parsed=[parse(x) for x in raw.splitlines()]; parsed=[x for x in parsed if x]
-   if not parsed: raise ValueError(f'Empty or unsupported source: {url}')
+      if not parsed:
+    print(f"WARNING: Empty or unsupported source: {url}")
+    continue
    for k,d,_ in parsed:
     if d not in excluded and not any((d==e and (t==k or t=='host-suffix')) or (t=='host-suffix' and d.endswith('.'+e)) for t,e in rules): candidates.add((k,d,url))
   (ROOT/'REVIEW.tsv').write_text('type\tdomain\tsource\n'+''.join('\t'.join(x)+'\n' for x in sorted(candidates)))
