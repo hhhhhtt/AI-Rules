@@ -1,0 +1,10 @@
+host-suffix, muse.ai, AI-Muse
+host-suffix, metaaivm.com, AI-Muse
+host-suffix, meta.ai, AI-Muse
+host-suffix, metaaiusercontent.com, AI-Muse
+host-suffix, ecto1usercontent.com, AI-Muse
+host-suffix, meta-agents-apps.workers.dev, AI-Muse
+host-suffix, auth.meta.com, AI-Muse
+host, production.museai.com, AI-Muse
+host, meta-ohttp-config-prod.fastly-edge.com, AI-Muse
+host, meta-ohttp-relay-prod.fastly-edge.com, AI-Muse

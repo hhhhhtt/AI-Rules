@@ -1,0 +1,4 @@
+host-suffix, deepseek.com, direct
+host-suffix, copilot.cloud.microsoft, direct
+host-suffix, m365copilotapp.svc.cloud.microsoft, direct
+host-suffix, m365.cloud.microsoft, direct
