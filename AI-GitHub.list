@@ -1,0 +1,217 @@
+# Personal AI rules for Quantumult X
+# Native QX format | 2027-01-01
+# Migrated from local configuration; existing policies required.
+
+# direct
+host-suffix, deepseek.com, direct
+host-suffix, copilot.cloud.microsoft, direct
+host-suffix, m365copilotapp.svc.cloud.microsoft, direct
+host-suffix, m365.cloud.microsoft, direct
+
+# AI-Claude
+host-suffix, anthropic.com, AI-Claude
+host-suffix, anthropic.team, AI-Claude
+host-suffix, claude.ai, AI-Claude
+host-suffix, claude.com, AI-Claude
+host-suffix, claudeusercontent.com, AI-Claude
+host-suffix, claude.app, AI-Claude
+host-suffix, claude.dev, AI-Claude
+host-suffix, claude.new, AI-Claude
+host-suffix, claude.site, AI-Claude
+host-suffix, claudemcpclient.com, AI-Claude
+host-suffix, claudemcpcontent.com, AI-Claude
+host-suffix, claudepages.dev, AI-Claude
+host-suffix, clau.de, AI-Claude
+host-suffix, servd-anthropic-website.b-cdn.net, AI-Claude
+
+# AI-Muse
+host-suffix, muse.ai, AI-Muse
+host-suffix, metaaivm.com, AI-Muse
+host-suffix, meta.ai, AI-Muse
+host-suffix, metaaiusercontent.com, AI-Muse
+host-suffix, ecto1usercontent.com, AI-Muse
+host-suffix, meta-agents-apps.workers.dev, AI-Muse
+host-suffix, auth.meta.com, AI-Muse
+host, production.museai.com, AI-Muse
+host, meta-ohttp-config-prod.fastly-edge.com, AI-Muse
+host, meta-ohttp-relay-prod.fastly-edge.com, AI-Muse
+
+# AI-ChatGPT
+host-suffix, chatgpt.com, AI-ChatGPT
+host-suffix, openai.com, AI-ChatGPT
+host-suffix, oaistatic.com, AI-ChatGPT
+host-suffix, oaiusercontent.com, AI-ChatGPT
+host-suffix, oaistatsig.com, AI-ChatGPT
+host-suffix, openaimerge.com, AI-ChatGPT
+host-suffix, chat.com, AI-ChatGPT
+host-suffix, sora.com, AI-ChatGPT
+host-suffix, searchgpt.com, AI-ChatGPT
+host-suffix, chatgpt.livekit.cloud, AI-ChatGPT
+host-suffix, openai.com.cdn.cloudflare.net, AI-ChatGPT
+host, openai-api.arkoselabs.com, AI-ChatGPT
+host, openaiapi-site.azureedge.net, AI-ChatGPT
+host, openaiassets.blob.core.windows.net, AI-ChatGPT
+host, openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net, AI-ChatGPT
+host, openaicom.imgix.net, AI-ChatGPT
+host, openaicomproductionae4b.blob.core.windows.net, AI-ChatGPT
+host, production-openaicom-storage.azureedge.net, AI-ChatGPT
+host-suffix, ai.com, AI-ChatGPT
+host-suffix, host.livekit.cloud, AI-ChatGPT
+host-suffix, turn.livekit.cloud, AI-ChatGPT
+
+# AI-Gemini
+host-suffix, gemini.google.com, AI-Gemini
+host-suffix, aistudio.google.com, AI-Gemini
+host-suffix, ai.google.dev, AI-Gemini
+host-suffix, deepmind.google, AI-Gemini
+host-suffix, deepmind.com, AI-Gemini
+host-suffix, generativeai.google, AI-Gemini
+host-suffix, bard.google.com, AI-Gemini
+host-suffix, gemini.google, AI-Gemini
+host, gemini.gstatic.com, AI-Gemini
+host, geminiweb-pa.clients.google.com, AI-Gemini
+host, geminiweb-pa.clients6.google.com, AI-Gemini
+host, generativelanguage.googleapis.com, AI-Gemini
+host, alkalimakersuite-pa.clients6.google.com, AI-Gemini
+host, aistudio-pa.googleapis.com, AI-Gemini
+host, makersuite.google.com, AI-Gemini
+host-suffix, notebooklm.google, AI-Gemini
+host-suffix, notebooklm.google.com, AI-Gemini
+host, notebooklm-pa.googleapis.com, AI-Gemini
+host-suffix, ai.studio, AI-Gemini
+host-suffix, notebooklm.googleapis.com, AI-Gemini
+host-suffix, labstailwind.pa.googleapis.com, AI-Gemini
+host-suffix, flow.google, AI-Gemini
+host-suffix, flow.google.com, AI-Gemini
+host-suffix, jules.google, AI-Gemini
+host-suffix, jules.google.com, AI-Gemini
+host-suffix, labs.google, AI-Gemini
+host-suffix, labs.google.com, AI-Gemini
+host-suffix, opal.google, AI-Gemini
+host-suffix, opal.google.com, AI-Gemini
+host-suffix, stitch.withgoogle.com, AI-Gemini
+
+# AI-Antigravity
+host-suffix, antigravity.google, AI-Antigravity
+host-suffix, antigravity.google.com, AI-Antigravity
+host-suffix, antigravity-unleash.goog, AI-Antigravity
+host, antigravity.googleapis.com, AI-Antigravity
+host, antigravity-pa.googleapis.com, AI-Antigravity
+host, cloudcode-pa.googleapis.com, AI-Antigravity
+host, daily-cloudcode-pa.googleapis.com, AI-Antigravity
+host, autopush-cloudcode-pa.googleapis.com, AI-Antigravity
+host, aicode.googleapis.com, AI-Antigravity
+host, businessaicode.googleapis.com, AI-Antigravity
+host-suffix, cloudaicompanion.googleapis.com, AI-Antigravity
+
+# AI-全球最优
+host-suffix, perplexity.ai, AI-全球最优
+host-suffix, perplexity.com, AI-全球最优
+host-suffix, pplx.ai, AI-全球最优
+host-suffix, grok.com, AI-全球最优
+host-suffix, x.ai, AI-全球最优
+host-suffix, poe.com, AI-全球最优
+host, grok.x.com, AI-全球最优
+host-suffix, midjourney.com, AI-全球最优
+host-suffix, runwayml.com, AI-全球最优
+host-suffix, pika.art, AI-全球最优
+host-suffix, ideogram.ai, AI-全球最优
+host-suffix, leonardo.ai, AI-全球最优
+host-suffix, elevenlabs.io, AI-全球最优
+host-suffix, suno.com, AI-全球最优
+host-suffix, udio.com, AI-全球最优
+host-suffix, lumalabs.ai, AI-全球最优
+host-suffix, klingai.com, AI-全球最优
+host-suffix, grokusercontent.com, AI-全球最优
+host-suffix, grok-sandbox.com, AI-全球最优
+host-suffix, grokipedia.com, AI-全球最优
+host-suffix, groksupport.com, AI-全球最优
+host-suffix, groktpcontent.com, AI-全球最优
+host-suffix, poecdn.net, AI-全球最优
+host-suffix, pplx-res.cloudinary.com, AI-全球最优
+host-suffix, elevenlabs.com, AI-全球最优
+host-suffix, suno.ai, AI-全球最优
+host-suffix, runway.com, AI-全球最优
+
+# AI-自动选择
+host-suffix, mistral.ai, AI-自动选择
+host-suffix, copilot.microsoft.com, AI-自动选择
+host-suffix, copilot.bing.com, AI-自动选择
+host, sydney.bing.com, AI-自动选择
+host-suffix, cursor.com, AI-自动选择
+host-suffix, cursor.sh, AI-自动选择
+host-suffix, cursorapi.com, AI-自动选择
+host-suffix, windsurf.com, AI-自动选择
+host-suffix, codeium.com, AI-自动选择
+host-suffix, githubcopilot.com, AI-自动选择
+host-suffix, lovable.dev, AI-自动选择
+host-suffix, bolt.new, AI-自动选择
+host-suffix, v0.dev, AI-自动选择
+host-suffix, v0.app, AI-自动选择
+host, copilot-proxy.githubusercontent.com, AI-自动选择
+host-suffix, openrouter.ai, AI-自动选择
+host-suffix, huggingface.co, AI-自动选择
+host-suffix, hf.co, AI-自动选择
+host-suffix, groq.com, AI-自动选择
+host-suffix, together.ai, AI-自动选择
+host-suffix, replicate.com, AI-自动选择
+host-suffix, cohere.com, AI-自动选择
+host-suffix, fireworks.ai, AI-自动选择
+host-suffix, cerebras.ai, AI-自动选择
+host-suffix, deepinfra.com, AI-自动选择
+host-suffix, you.com, AI-自动选择
+host-suffix, phind.com, AI-自动选择
+host-suffix, gamma.app, AI-自动选择
+host-suffix, character.ai, AI-自动选择
+host-suffix, jasper.ai, AI-自动选择
+host-suffix, scite.ai, AI-自动选择
+host-suffix, elicit.com, AI-自动选择
+host-suffix, consensus.app, AI-自动选择
+host-suffix, cursor-cdn.com, AI-自动选择
+host-suffix, cursorvm.com, AI-自动选择
+host-suffix, codeiumdata.com, AI-自动选择
+host-suffix, copilot.com, AI-自动选择
+host-suffix, copilot-stg.com, AI-自动选择
+host-suffix, hf.space, AI-自动选择
+host-suffix, manus.im, AI-自动选择
+host-suffix, manus.ai, AI-自动选择
+host-suffix, manuscdn.com, AI-自动选择
+host-suffix, genspark.ai, AI-自动选择
+host-suffix, devin.ai, AI-自动选择
+host-suffix, cline.bot, AI-自动选择
+host-suffix, roocode.com, AI-自动选择
+host-suffix, opencode.ai, AI-自动选择
+host-suffix, openclaw.ai, AI-自动选择
+host-suffix, replit.com, AI-自动选择
+host-suffix, kiro.dev, AI-自动选择
+host-suffix, kilo.ai, AI-自动选择
+host-suffix, kilocode.ai, AI-自动选择
+host-suffix, tabnine.com, AI-自动选择
+host-suffix, sourcegraph.com, AI-自动选择
+host-suffix, dify.ai, AI-自动选择
+host-suffix, ollama.com, AI-自动选择
+host-suffix, ollama.ai, AI-自动选择
+host-suffix, lmstudio.ai, AI-自动选择
+host-suffix, pi.ai, AI-自动选择
+host-suffix, coze.com, AI-自动选择
+host-suffix, stability.ai, AI-自动选择
+host-suffix, civitai.com, AI-自动选择
+host-suffix, heygen.com, AI-自动选择
+host-suffix, heygen.ai, AI-自动选择
+host-suffix, descript.com, AI-自动选择
+host-suffix, quillbot.com, AI-自动选择
+host-suffix, grammarly.com, AI-自动选择
+host-suffix, otter.ai, AI-自动选择
+host-suffix, fireflies.ai, AI-自动选择
+host-suffix, tavily.com, AI-自动选择
+host-suffix, exa.ai, AI-自动选择
+host-suffix, langchain.com, AI-自动选择
+host-suffix, langsmith.com, AI-自动选择
+host-suffix, langfuse.com, AI-自动选择
+host-suffix, pinecone.io, AI-自动选择
+host-suffix, qdrant.tech, AI-自动选择
+host-suffix, runpod.io, AI-自动选择
+host-suffix, modal.com, AI-自动选择
+host-suffix, together.xyz, AI-自动选择
+host-suffix, cohere.ai, AI-自动选择
+
